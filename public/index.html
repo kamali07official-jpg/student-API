@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | Campus Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside class="side">
+  <a class="brand" href="index.html"><i>S</i>Campus Desk</a>
+  <nav class="nav">
+    <a href="index.html" class="active">Dashboard</a>
+    <a href="students.html" >All students</a>
+    <a href="add-student.html" >Register student</a>
+  </nav>
+  <div class="foot"><span class="pill"><i class="dot" id="dbDot"></i><span id="dbText">Checking database</span></span></div>
+</aside>
+<main>
+  <div class="top">
+    <div><h1>Good to see you, Admin</h1><p>Here is how your campus looks right now.</p></div>
+    <a class="btn" href="add-student.html">+ Register student</a>
+  </div>
+  <section class="hero">
+    <div class="count-card"><small>Students enrolled</small><div class="big" id="total">0</div><p>Every one of them is stored in MySQL and served by your REST API.</p></div>
+    <div class="panel"><h2>Department mix</h2><p class="sub">Each colour is one department. Wider means more students.</p>
+      <div class="mix" id="mix"></div><div class="legend" id="legend"></div></div>
+  </section>
+  <section class="grid2">
+    <div class="panel"><h2>Students by year</h2><p class="sub">How the batches are spread.</p><div class="years" id="years"></div></div>
+    <div class="panel"><h2>Recently joined</h2><p class="sub">The latest five registrations.</p><ul class="recent" id="recent"></ul></div>
+  </section>
+  <section class="endpoints">
+    <h2>API endpoints</h2>
+    <div class="ep"><span class="verb POST">POST</span><span>/api/students</span><span>Register a student</span></div>
+    <div class="ep"><span class="verb GET">GET</span><span>/api/students</span><span>Retrieve all students</span></div>
+    <div class="ep"><span class="verb GET">GET</span><span>/api/students/:id</span><span>Retrieve one student</span></div>
+    <div class="ep"><span class="verb PUT">PUT</span><span>/api/students/:id</span><span>Update a student</span></div>
+    <div class="ep"><span class="verb DELETE">DELETE</span><span>/api/students/:id</span><span>Delete a student</span></div>
+  </section>
+</main>
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+</body></html>

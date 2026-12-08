@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit student | Campus Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside class="side">
+  <a class="brand" href="index.html"><i>S</i>Campus Desk</a>
+  <nav class="nav">
+    <a href="index.html" >Dashboard</a>
+    <a href="students.html" >All students</a>
+    <a href="add-student.html" >Register student</a>
+  </nav>
+  <div class="foot"><span class="pill"><i class="dot" id="dbDot"></i><span id="dbText">Checking database</span></span></div>
+</aside>
+<main><div class="top"><div><h1>Edit student</h1><p>Change any detail and save.</p></div></div>
+  <div class="form-card">
+    <div class="errors" id="errors" role="alert"></div>
+    <form id="form" novalidate>
+      <div class="fgrid">
+        <div class="field"><label for="roll_no">Roll number</label><input id="roll_no" name="roll_no" placeholder="CS101" required></div>
+        <div class="field"><label for="name">Full name</label><input id="name" name="name" placeholder="Priya Sharma" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="priya@example.com" required></div>
+        <div class="field"><label for="phone">Phone (10 digits)</label><input id="phone" name="phone" inputmode="numeric" maxlength="10" placeholder="9876543210" required></div>
+        <div class="field"><label for="department">Department</label>
+          <select id="department" name="department" required>
+            <option value="">Choose a department</option>
+            <option>Computer Science</option><option>Information Technology</option><option>Electronics</option>
+            <option>Mechanical</option><option>Civil</option><option>Electrical</option><option>Business Administration</option>
+          </select></div>
+        <div class="field"><label for="year">Year</label>
+          <select id="year" name="year" required><option value="">Choose a year</option><option value="1">Year 1</option><option value="2">Year 2</option><option value="3">Year 3</option><option value="4">Year 4</option></select></div>
+        <div class="field full"><label for="city">City (optional)</label><input id="city" name="city" placeholder="Chennai"></div>
+      </div>
+      <div class="form-actions"><button class="btn" type="submit">Save student</button><a class="btn ghost" href="students.html">Cancel</a></div>
+    </form>
+  </div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/form.js"></script>
+</body></html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All students | Campus Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside class="side">
+  <a class="brand" href="index.html"><i>S</i>Campus Desk</a>
+  <nav class="nav">
+    <a href="index.html" >Dashboard</a>
+    <a href="students.html" class="active">All students</a>
+    <a href="add-student.html" >Register student</a>
+  </nav>
+  <div class="foot"><span class="pill"><i class="dot" id="dbDot"></i><span id="dbText">Checking database</span></span></div>
+</aside>
+<main>
+  <div class="top">
+    <div><h1>All students</h1><p>Search, edit or remove anyone on the roll.</p></div>
+    <a class="btn" href="add-student.html">+ Register student</a>
+  </div>
+  <div class="tools"><input class="search" id="search" type="search" placeholder="Search by name, roll number, email or department" aria-label="Search students"></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Student</th><th>Roll no.</th><th>Department</th><th>Year</th><th>Contact</th><th>Actions</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+</main>
+<dialog id="dlg"><h3>Delete student?</h3><p><b id="dlgName"></b> will be removed permanently.</p>
+  <div class="row"><button class="btn ghost" id="cancel">Keep student</button><button class="btn danger" id="confirm">Delete student</button></div></dialog>
+<script src="js/api.js"></script>
+<script src="js/students.js"></script>
+</body></html>
